@@ -1,0 +1,116 @@
+body{
+    font-family: "Yu Gothic", "Helvetica", sans-serif;
+    background-color: #faf8f5;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+main, section, header, footer, aside, nav {
+    padding: 20px;
+}
+header{
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+}
+nav{
+    padding: 10px 20px;
+    text-align: center;
+}
+nav ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+nav li{
+    display: flex;
+    margin-right: 15px;
+}
+nav a{
+    text-decoration: none;
+    color: #eee;
+}
+nav a:hover{
+    color: red;
+    font-weight: bold;
+}
+section{
+    text-align: center;
+}
+section h2{
+    display:  inline-block;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+img{
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin: 10px 0;
+    box-shadow: 0 4px 10px 0 #aaaaaa;
+}
+.menu-items{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+.item{
+    text-align: center;
+}
+.item:hover{
+    background-color: #4CAF50;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: background-color 0.7s ease;
+}
+form{
+    margin-top: 20px;
+}
+input[type="email"],
+input[type="text"]{
+    display: inline-block;
+    width: 50%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+textarea{
+    display: inline-block;
+    width: 50%;
+    height: 50px;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: none;
+    box-sizing: border-box;
+}
+button{
+    display: inline-block;
+    display: block;
+    width: 50%;
+    margin: 0 auto;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+button:hover{
+    background-color: #45a049;
+}
+footer{
+    background-color: #006400;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
